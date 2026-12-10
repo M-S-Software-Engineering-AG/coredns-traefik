@@ -28,7 +28,7 @@ jobs:
           # renovate: datasource=docker depName=traefik
           traefik_prev=v3.6.25
           # renovate: datasource=docker depName=traefik
-          traefik_v2=v2.11.65
+          traefik_v2=v2.11.66
           echo "coredns=[\"$coredns\"]" >> "$GITHUB_OUTPUT"
           echo "traefik=[\"$traefik_latest\",\"$traefik_prev\",\"$traefik_v2\"]" >> "$GITHUB_OUTPUT"
 
